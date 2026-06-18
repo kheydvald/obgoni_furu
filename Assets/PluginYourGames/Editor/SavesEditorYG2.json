@@ -1,0 +1,47 @@
+{
+    "intExample": 5,
+    "strExample": "Hello!",
+    "boolExample": [
+        false,
+        false,
+        false,
+        false
+    ],
+    "idSave": 1516,
+    "currentFuel": 55.72676086425781,
+    "maxFuel": 100.0,
+    "overtakeCount": 0,
+    "bestOvertakeScore": 219,
+    "playerSpeed": 35.49999237060547,
+    "playerPosition": {
+        "x": -2.4999258518218996,
+        "y": -0.0467451810836792,
+        "z": 1682.39013671875
+    },
+    "currentLane": 1,
+    "playerLives": 3,
+    "maxLives": 3,
+    "gameTime": 21.29768180847168,
+    "totalGameTime": 30.06011962890625,
+    "lastSaveTime": 21.29768180847168,
+    "gamesPlayed": 101,
+    "currentMinSpawnInterval": 0.8399999141693115,
+    "currentMaxSpawnInterval": 1.1999998092651368,
+    "currentMinCarsPerWave": 1,
+    "currentMaxCarsPerWave": 10,
+    "currentMaxCarsPerLane": 2,
+    "currentMaxCarsPerRow": 1,
+    "difficultyTimer": 8.699697494506836,
+    "levelsUnlocked": [
+        true,
+        true,
+        true,
+        true
+    ],
+    "levelsCompleted": [
+        true,
+        true,
+        true,
+        true
+    ]
+}

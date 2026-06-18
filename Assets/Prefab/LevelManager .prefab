@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8505892741892020863
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3472615192046571096}
+  - component: {fileID: 9054913940242609768}
+  m_Layer: 0
+  m_Name: 'LevelManager '
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3472615192046571096
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8505892741892020863}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2338.0464, y: 0, z: 2004.6217}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9054913940242609768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8505892741892020863}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce30682913d4ab4b89448aa2c2506ba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  levels:
+  - levelNumber: 1
+    requiredOvertakes: 5
+    isUnlocked: 1
+    isCompleted: 0
+    sceneName: Level1
+  - levelNumber: 2
+    requiredOvertakes: 6
+    isUnlocked: 0
+    isCompleted: 0
+    sceneName: Level2
+  - levelNumber: 3
+    requiredOvertakes: 7
+    isUnlocked: 0
+    isCompleted: 0
+    sceneName: Level3
+  - levelNumber: 4
+    requiredOvertakes: 8
+    isUnlocked: 0
+    isCompleted: 0
+    sceneName: Level4
+  nextLevelButton: {fileID: 0}
+  levelCompletePanel: {fileID: 0}
+  levelCompleteUI: {fileID: 0}
+  overtakeCounter: {fileID: 0}
